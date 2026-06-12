@@ -7,7 +7,6 @@ venv/
 
 # Data
 data/_combined_corpus.txt
-data/*.txt   # 如果不希望上传版权内容
 *.mobi
 
 # Model & tokenizer
